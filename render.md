@@ -1,0 +1,1 @@
+render function contains things you want to be rendered
