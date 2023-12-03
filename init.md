@@ -1,0 +1,1 @@
+The init function should contain resources required for the page and things that should be executed upon page loading. After it will call the render function
